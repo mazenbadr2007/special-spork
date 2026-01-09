@@ -1,0 +1,82 @@
+
+.rtl-mode {
+    direction: rtl;
+    text-align: right;
+}
+
+
+.rtl-mode .sidebar {
+    right: 0;
+    left: auto;
+    border-right: none;
+    border-left: 1px solid var(--bs-border-color);
+}
+
+.rtl-mode .sidebar-nav li a i {
+    margin-left: 10px;
+    margin-right: 0;
+}
+
+.rtl-mode .sidebar-header,
+.rtl-mode .sidebar-footer {
+    text-align: right;
+}
+
+
+.rtl-mode .form-control,
+.rtl-mode .form-select,
+.rtl-mode .input-group-text {
+    text-align: right;
+}
+
+.rtl-mode .input-group > :not(:first-child):not(.dropdown-menu):not(.valid-tooltip):not(.valid-feedback):not(.invalid-tooltip):not(.invalid-feedback) {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-top-left-radius: 0.375rem;
+    border-bottom-left-radius: 0.375rem;
+}
+
+.rtl-mode .input-group > :not(:last-child):not(.dropdown-toggle):not(.dropdown-menu) {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 0.375rem;
+    border-bottom-right-radius: 0.375rem;
+}
+
+
+.rtl-mode .table th {
+    text-align: right;
+}
+
+
+.rtl-mode .dropdown-menu {
+    text-align: right;
+    right: 0;
+    left: auto;
+}
+
+
+.rtl-mode .card-header,
+.rtl-mode .card-footer {
+    text-align: right;
+}
+
+
+.rtl-mode .btn-group > .btn:not(:first-child),
+.rtl-mode .btn-group > .btn-group:not(:first-child) {
+    margin-right: -1px;
+    margin-left: 0;
+}
+
+.rtl-mode .btn-group > .btn:not(:last-child):not(.dropdown-toggle),
+.rtl-mode .btn-group > .btn-group:not(:last-child) > .btn {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 0.375rem;
+    border-bottom-right-radius: 0.375rem;
+}
+
+
+body, .sidebar, .card, .form-control, .table {
+    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}

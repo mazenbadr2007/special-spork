@@ -1,0 +1,103 @@
+
+html.dark-mode {
+    --bs-body-color: #e9e9e9;
+    --bs-body-bg: #1a1a2e;
+    --bs-border-color: #2d3748;
+    --bs-tertiary-bg: #16213e;
+    --bs-secondary-bg: #1e2a4a;
+    --bs-primary-rgb: 88, 101, 242;
+}
+
+
+html.dark-mode body {
+    color: var(--bs-body-color);
+    background-color: var(--bs-body-bg);
+}
+
+
+html.dark-mode .card,
+html.dark-mode .modal-content {
+    background-color: var(--bs-tertiary-bg);
+    border-color: var(--bs-border-color);
+    color: var(--bs-body-color);
+}
+
+html.dark-mode .card-header,
+html.dark-mode .modal-header,
+html.dark-mode .card-footer,
+html.dark-mode .modal-footer {
+    background-color: var(--bs-secondary-bg);
+    border-color: var(--bs-border-color);
+}
+
+
+html.dark-mode .table {
+    --bs-table-color: var(--bs-body-color);
+    --bs-table-bg: var(--bs-tertiary-bg);
+    --bs-table-border-color: var(--bs-border-color);
+    --bs-table-striped-bg: rgba(255, 255, 255, 0.05);
+    --bs-table-hover-bg: rgba(255, 255, 255, 0.1);
+}
+
+
+html.dark-mode .form-control,
+html.dark-mode .form-select,
+html.dark-mode .input-group-text {
+    background-color: var(--bs-secondary-bg);
+    border-color: var(--bs-border-color);
+    color: var(--bs-body-color);
+}
+
+html.dark-mode .form-control:focus,
+html.dark-mode .form-select:focus {
+    background-color: var(--bs-secondary-bg);
+    border-color: rgba(var(--bs-primary-rgb), 0.5);
+    box-shadow: 0 0 0 0.25rem rgba(var(--bs-primary-rgb), 0.25);
+    color: var(--bs-body-color);
+}
+
+
+html.dark-mode .sidebar {
+    background-color: var(--bs-tertiary-bg);
+    border-right-color: var(--bs-border-color);
+}
+
+html.dark-mode .sidebar-nav li a {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+html.dark-mode .sidebar-nav li a:hover,
+html.dark-mode .sidebar-nav li.active a {
+    background-color: rgba(var(--bs-primary-rgb), 0.2);
+    color: white;
+}
+
+
+html.dark-mode .btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+
+html.dark-mode .text-muted {
+    color: #a0a0b0 !important;
+}
+
+
+html.dark-mode .fc {
+    color: var(--bs-body-color);
+}
+
+html.dark-mode .fc .fc-button-primary {
+    background-color: rgba(var(--bs-primary-rgb), 1);
+    border-color: rgba(var(--bs-primary-rgb), 1);
+}
+
+html.dark-mode .fc .fc-daygrid-day.fc-day-today {
+    background-color: rgba(var(--bs-primary-rgb), 0.2);
+}
+
+
+html.dark-mode .chart-container {
+    background-color: var(--bs-tertiary-bg);
+    border-color: var(--bs-border-color);
+}
